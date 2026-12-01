@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bandi Tarun – Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+        :root{--bg:#EEF1F5;--surface:#FFFFFF;--ink:#1B2430;--muted:#556070;--accent:#2F54EB;--accent-ink:#FFFFFF;--line:#D5DBE4;--ok:#1B7F4B;--bad:#C0392B;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151D;--surface:#1A2230;--ink:#E8ECF2;--muted:#9AA6B8;--accent:#7C98FF;--accent-ink:#10151D;--line:#2B3547;--ok:#5FD08F;--bad:#FF7B6B}}
+:root[data-theme="dark"]{--bg:#10151D;--surface:#1A2230;--ink:#E8ECF2;--muted:#9AA6B8;--accent:#7C98FF;--accent-ink:#10151D;--line:#2B3547;--ok:#5FD08F;--bad:#FF7B6B}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;gap:1rem;flex-wrap:wrap}
+nav b{font:700 1.1rem "Bricolage Grotesque",sans-serif}
+nav div{display:flex;gap:1.25rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:3rem 0 4.5rem}
+h1{font-size:clamp(3rem,9vw,6.2rem);font-weight:800;letter-spacing:-.03em}
+.role{font:500 1.3rem "Bricolage Grotesque",sans-serif;color:var(--accent);margin:1rem 0 1.25rem}
+.hero p{max-width:34rem;color:var(--muted);margin:0 0 1.75rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.8rem 1.35rem;border-radius:10px;text-decoration:none;font-weight:500;border:2px solid var(--accent)}
+.btn.p{background:var(--accent);color:var(--accent-ink)}
+.btn.s{color:var(--ink);border-color:var(--line)}
+.win{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.bar{display:flex;gap:6px;padding:.7rem .9rem;border-bottom:1px solid var(--line)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.win .in{padding:1.25rem}
+.win h3{font-size:1.15rem;margin-bottom:.25rem}
+.win small{color:var(--muted);display:block;margin-bottom:1rem}
+.win label{font-weight:500;font-size:.95rem}
+.win input{width:100%;margin:.4rem 0 .5rem;padding:.7rem .8rem;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.win input.ok{border-color:var(--ok)}.win input.bad{border-color:var(--bad)}
+#msg{min-height:1.5rem;font-size:.95rem;margin:0}
+#msg.ok{color:var(--ok)}#msg.bad{color:var(--bad)}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:1.75rem;letter-spacing:-.02em}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.about p{margin:0 0 1rem;max-width:34rem}
+.edu{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+.edu b{font:700 1.2rem "Bricolage Grotesque",sans-serif;display:block}
+.edu span{color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.sk{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.25rem}
+.sk h3{font-size:1.05rem;margin-bottom:.75rem}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.sk li{padding:.25rem .7rem;border-radius:99px;border:1px solid var(--line);font-size:.92rem}
+.proj{display:grid;gap:1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:14px;padding:1.5rem}
+.card h3{font-size:1.35rem;margin-bottom:.6rem}
+.card ul{margin:0;padding-left:1.15rem;color:var(--muted)}
+.card li{margin:.3rem 0}
+.tag{display:inline-block;font-size:.85rem;color:var(--muted);margin-bottom:.6rem}
+.certs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.certs li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.25rem}
+.certs b{display:block;font-weight:500}.certs span{color:var(--muted);font-size:.95rem}
+.contact{text-align:left}
+.contact a.big{font:800 clamp(1.4rem,4.5vw,2.6rem) "Bricolage Grotesque",sans-serif;text-decoration:none;color:var(--accent);word-break:break-all}
+.contact p{color:var(--muted)}
+footer{padding:2rem 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:760px){.hero,.about{grid-template-columns:1fr}.hero{padding-top:1.5rem}}
+    </style>
+
+    <script>
+        (function(){
+var i=document.getElementById('em'),m=document.getElementById('msg');
+i.addEventListener('input',function(){
+var v=i.value.trim();
+i.className='';m.className='';
+if(!v){m.textContent='';return}
+if(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){i.className='ok';m.className='ok';m.textContent='Looks good. That’s a valid email.'}
+else{i.className='bad';m.className='bad';m.textContent='Add a name, an @ sign, and a domain like example.com.'}
+});
+})();
+    </script>
+<div class="wrap">
+<nav><b>Bandi Tarun</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<div>
+<h1>Bandi Tarun</h1>
+<div class="role">Software Developer</div>
+<p>I build responsive, interactive websites with JavaScript and React. I’m a 2026 Computer Science graduate looking for my first developer role.</p>
+<div class="btns"><a class="btn p" href="#projects">See my work</a><a class="btn s" href="mailto:btharunbtech@gmail.com">Email me</a></div>
+</div>
+<div class="win" aria-label="Live form validation demo">
+<div class="bar"><i></i><i></i><i></i></div>
+<div class="in">
+<h3>Try my form validation</h3>
+<small>A small demo written in plain JavaScript.</small>
+<label for="em">Email address</label>
+<input id="em" type="text" placeholder="you@example.com" autocomplete="off">
+<p id="msg" role="status"></p>
+</div>
+</div>
+</header>
+
+<section id="about">
+<h2>About me</h2>
+<div class="about">
+<div>
+<p>I’m a Computer Science and Engineering graduate who enjoys turning ideas into working web pages. I work with HTML, CSS, JavaScript, Tailwind CSS, and React.js, and I also know Java and MySQL.</p>
+<p>I like solving problems step by step, working with a team, and learning new tools quickly.</p>
+</div>
+<div class="edu">
+<b>B.Tech, Computer Science and Engineering</b>
+<span>JNTUA, Anantapur<br>DR KV Subba Reddy Institute of Technology, Kurnool<br>Graduating 2026 · CGPA 7.1</span>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="sk"><h3>Languages</h3><ul><li>Java</li><li>JavaScript</li><li>Python (basics)</li></ul></div>
+<div class="sk"><h3>Front end</h3><ul><li>React.js</li><li>HTML</li><li>CSS</li><li>Tailwind CSS</li></ul></div>
+<div class="sk"><h3>Databases</h3><ul><li>SQL</li><li>MySQL</li></ul></div>
+<div class="sk"><h3>Tools and soft skills</h3><ul><li>MS Excel</li><li>Microsoft Office</li><li>Communication</li><li>Teamwork</li><li>Problem-solving</li></ul></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="proj">
+<div class="card">
+<h3>Responsive portfolio website</h3>
+<span class="tag">HTML · CSS · JavaScript</span>
+<ul><li>Designed a clean layout that works on phones, tablets, and desktops.</li><li>Added form validation, event handling, DOM manipulation, and dynamic content.</li><li>Tested across browsers for consistent behavior.</li></ul>
+</div>
+<div class="card">
+<h3>Image deblurring with GANs</h3>
+<span class="tag">Machine learning · Computer vision</span>
+<ul><li>Studied how to restore motion-blurred images.</li><li>Explored how generator and discriminator networks recover image detail.</li><li>Looked at uses in surveillance, medical imaging, and computer vision.</li></ul>
+</div>
+</div>
+</section>
+
+<section id="certs">
+<h2>Certifications</h2>
+<ul class="certs">
+<li><b>Web Development Fundamentals</b><span>IBM SkillsBuild</span></li>
+<li><b>JavaScript Certification</b><span>IBM</span></li>
+<li><b>Artificial Intelligence Fundamentals</b><span>Google</span></li>
+<li><b>AI Agents and Machine Learning</b><span>Google and Kaggle</span></li>
+</ul>
+</section>
+
+<section id="contact" class="contact">
+<h2>Let’s work together</h2>
+<p>I’m open to entry-level software developer and front-end roles.</p>
+<a class="big" href="mailto:btharunbtech@gmail.com">btharunbtech@gmail.com</a>
+<p><a href="tel:+919989842240">+91 99898 42240</a></p>
+</section>
+<footer>© 2026 Bandi Tarun</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
